@@ -8,27 +8,27 @@
 
 let
   pname = "coderabbit";
-  version = "0.7.6";
+  version = "0.9.7";
 
   sources = {
     x86_64-linux = {
       asset = "${pname}-linux-x64.zip";
-      hash = "sha256-hToXJ2CasP8fVoY/pt56zz3lk6bcG9f5GjLxHFck/8k=";
+      hash = "sha256-E4LYG2uYv73m56+9Upw6sfMVTLtsvfXYvrOIMYq1nFw=";
     };
 
     aarch64-linux = {
       asset = "${pname}-linux-arm64.zip";
-      hash = "sha256-InBkGmMUvvDaMuWQPdxt5iZTVJYvfPZR/FgaSpHyJEc=";
+      hash = "sha256-MzgodMvbIBEJ6hQPS0HxQUNJHDoRZFjUcekmQKh+amc=";
     };
 
     x86_64-darwin = {
       asset = "${pname}-darwin-x64.zip";
-      hash = "sha256-HGJC3sigmD/3CEK8HQ6MiI0akrGtgK+5acAMlMSCpwQ=";
+      hash = "sha256-8yu/Zz3hKSswEHroktoy+mXBofG7eQBH2pn9ejp/Bmg=";
     };
 
     aarch64-darwin = {
       asset = "${pname}-darwin-arm64.zip";
-      hash = "sha256-+XDmCOODEU4e3yFO6nGpnWYE6h3QnAHnVO5rjUuFLLE=";
+      hash = "sha256-MZXeuvnGhbyDXHk6HTBsJYSGmcaBAMyGkqEy+qJSC9E=";
     };
   };
 
