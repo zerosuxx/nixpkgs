@@ -12,6 +12,7 @@
 - `kubelogin`
 - `labctl`
 - `ollama`
+- `playwright-browsers_1_63_0` — Chromium and other browsers for Playwright 1.63.0
 - `railway`
 - `render-cli` — `render`
 - `supabase-cli` — `supabase`
