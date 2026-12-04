@@ -3,6 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-playwright.url = "github:NixOS/nixpkgs/55ba7f49ef2962b42cbd126522b7df5f95037679";
     flake-parts.url = "github:hercules-ci/flake-parts";
   };
 
@@ -28,6 +29,7 @@
           kubelogin = callPackage ./pkgs/k/kubelogin { };
           labctl = callPackage ./pkgs/l/labctl { };
           ollama = callPackage ./pkgs/o/ollama { };
+          playwright-browsers_1_63_0 = inputs.nixpkgs-playwright.legacyPackages.${system}.playwright-driver.browsers;
           railway = callPackage ./pkgs/r/railway { };
           render-cli = callPackage ./pkgs/r/render-cli { };
           sofka = callPackage ./pkgs/s/sofka { };
